@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>導航、溝通與防護全方位聲控導盲系統</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Noto Sans TC', sans-serif;
+      margin: 0;
+      background: radial-gradient(circle at top left, #1e293b, #0f172a);
+      color: #e2e8f0;
+      line-height: 1.8;
+    }
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+      color: white;
+      box-shadow: 0 4px 30px rgba(0,0,0,0.2);
+    }
+    header h1 { font-size: 2em; margin: 0; }
+    header p { font-size: 1.1em; opacity: 0.9; }
+    nav {
+      background: rgba(15,23,42,0.8);
+      backdrop-filter: blur(10px);
+      display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;
+      padding: 10px 0;
+    }
+    nav a {
+      color: #bae6fd; text-decoration: none; font-weight: 700;
+      padding: 8px 14px; border-radius: 6px; transition: background 0.3s;
+    }
+    nav a:hover { background: rgba(59,130,246,0.2); }
+    section {
+      max-width: 900px; margin: 60px auto;
+      background: rgba(30,41,59,0.6); border-radius: 14px;
+      padding: 30px; box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+    }
+    h2 { color: #7dd3fc; border-bottom: 2px solid #38bdf8; padding-bottom: 6px; }
+    footer { text-align: center; padding: 30px; font-size: 0.9em; color: #94a3b8; }
+    @media(max-width:600px){ section {margin: 30px 10px; padding: 20px;} }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>導航、溝通與防護全方位聲控導盲系統</h1>
+    <p>以智慧科技整合避障、導航與語音溝通，打造更安全的視障輔助工具</p>
+  </header>
+  <nav>
+    <a href="#intro">前言</a>
+    <a href="#purpose">研究目的</a>
+    <a href="#design">系統設計</a>
+    <a href="#result">研究結果</a>
+    <a href="#conclusion">結論</a>
+  </nav>
+  <section id="intro">
+    <h2>前言</h2>
+    <p>視障者在日常生活中面臨許多行動與溝通上的挑戰，特別是在戶外環境中，導航與避障成為他們安全與自主移動的重要課題。本研究設計一款智慧化輔助設備，將導盲杖與雨傘整合，並搭載感測器與語音輔助功能，以提供視障者更便捷的導航與溝通體驗。</p>
+  </section>
+  <section id="purpose">
+    <h2>研究目的</h2>
+    <ul>
+      <li>探究視障者使用導盲杖與手機輔助軟體之需求</li>
+      <li>設計導盲杖與雨傘結合的卡榫裝置</li>
+      <li>整合避障與語音溝通感測技術</li>
+      <li>開發適合視障者使用的語音輸入手機系統</li>
+      <li>實現感測器與手機多功能整合的導盲系統</li>
+    </ul>
+  </section>
+  <section id="design">
+    <h2>系統設計與方法</h2>
+    <p>本系統以 App Inventor 製作手機應用程式，搭配 Arduino + 超音波感測器 與 蜂鳴器 達成避障功能。藍牙模組負責資料傳輸，讓手機可即時接收距離資訊。透過語音辨識，視障者能以聲音操作導航、查詢天氣、備忘錄與時間等功能。</p>
+    <p>導盲杖與雨傘卡榫採 3D 列印設計，可拆卸與固定，提升攜帶便利性。避障感測器安裝於導盲杖尾端 40 公分處，偵測距離約 175 公分，能有效提醒使用者前方障礙物。</p>
+  </section>
+  <section id="result">
+    <h2>研究結果</h2>
+    <p>本研究成功開發：</p>
+    <ul>
+      <li>超音波避障系統：可偵測 175 公分內障礙物，蜂鳴器提示安全距離。</li>
+      <li>3D 卡榫導盲杖：將導盲杖與雨傘結合，方便雨天使用。</li>
+      <li>語音輔助手機應用：整合報時、報溫、導航、備忘錄、藍牙通訊與文字顯示等功能。</li>
+    </ul>
+  </section>
+  <section id="conclusion">
+    <h2>結論</h2>
+    <p>本研究開發的全方位聲控導盲系統，成功整合避障、語音溝通與雨傘卡榫設計，有效提升視障者的安全與便利性。未來可進一步開發上方避障偵測與自動求救功能，使導盲杖更智慧化，真正實現視障者友善生活的願景。</p>
+  </section>
+  <footer>&copy; 2025 導航、溝通與防護全方位聲控導盲系統 — 製作團隊敬上</footer>
+</body>
+</html>
